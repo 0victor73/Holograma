@@ -4,12 +4,12 @@ Um widget para Windows que projeta uma imagem ou um vídeo como holograma na ár
 
 ![Holograma ligando e projetando um astronauta](docs/holograma.gif)
 
-Ele fica atrás das janelas, como parte do papel de parede. É um único `.exe`: não precisa instalar nada, nem o Rainmeter.
+Ele fica atrás das janelas, como parte do papel de parede. É um único `.exe`: não precisa instalar nada.
 
 ## O que ele faz
 
 - **Imagem, GIF ou vídeo:** PNG, JPG, WEBP, GIF animado, MP4 e outros formatos que o Windows reconhece.
-- **Recorte automático:** reconhece a pessoa na foto e tira o fundo, com cabelo e tudo. Se a foto for uma cena, como um show, mostra a imagem inteira.
+- **Recorte automático:** reconhece a pessoa na foto e tira o fundo, com cabelo e tudo. Se a foto for uma cena, como uma paisagem, mostra a imagem inteira.
 - **Animação:** o disco gira, os raios cintilam, uma linha de varredura passa pela imagem e o sinal falha de vez em quando.
 - **Cores:** seis prontas, mais um seletor com prévia ao vivo.
 - **Leve:** cerca de 0,3% do processador com uma imagem. A animação pausa quando uma janela cobre o holograma.

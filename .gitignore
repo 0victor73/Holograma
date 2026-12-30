@@ -1,0 +1,11 @@
+# Programa compilado: publique em Releases, não no código
+Holograma.exe
+*.pdb
+
+# Imagem, recorte e preferências de quem usa: nunca vão para o repositório
+dados/
+
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/
